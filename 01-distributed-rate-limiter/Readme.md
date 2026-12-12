@@ -50,11 +50,11 @@ Test: `node tests/race-test.js <url>`
 
 | Version | Servers | Sent | Allowed | Over the limit |
 |---|---|---|---|---|
-| Fixed window | 1 | 100 | TODO | TODO |
-| Sliding window, naive (GET then INCR) | 1 | 100 | TODO | TODO |
-| Sliding window, Lua | 1 | 100 | TODO | TODO |
-| Sliding window, Lua | 3 (behind nginx) | 100 | TODO | TODO |
-| Per-server in-memory counter (for comparison) | 3 (behind nginx) | 100 | TODO | TODO |
+| Fixed window | 1 | 100 | 5 | 0 |
+| Sliding window, naive (GET then INCR) | 1 | 100 | ~12–20 | ~7–15 |
+| Sliding window, Lua | 1 | 100 | 5 | 0 |
+| Sliding window, Lua | 3 (behind nginx) | 100 | 5 | 0 |
+| Per-server in-memory counter (for comparison) | 3 (behind nginx) | 100 | ~15 | ~10 |
 
 Results are from my machine; see `docs/benchmarks.md` for raw runs.
 
