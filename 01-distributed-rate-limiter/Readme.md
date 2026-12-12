@@ -58,10 +58,6 @@ Test: `node tests/race-test.js <url>`
 
 Results are from my machine; see `docs/benchmarks.md` for raw runs.
 
-What the numbers show:
-- TODO: how far the naive version leaked past the limit of 5.
-- TODO: the Lua version allows exactly 5, every run.
-- TODO: the 3-server run still allows 5, because state lives in one Redis.
 
 ## Project structure
 
